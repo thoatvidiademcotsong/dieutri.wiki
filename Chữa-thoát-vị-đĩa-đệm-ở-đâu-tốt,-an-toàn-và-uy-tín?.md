@@ -17,11 +17,15 @@ Phẫu thuật thoát vị đĩa đệm bao gồm mổ hở, mổ nội soi, dù
 Ngoài ra, người bệnh còn có thể lựa chọn những cách can thiệp khác ít xâm lấn hơn như dùng hóa chất làm tiêu nhân nhầy, cắt đĩa đệm nội soi qua da, nhiệt điện, giảm áp đĩa đệm bằng laser qua da,...
 
 Chữa thoát vị đĩa đệm bằng laser, mổ hở, phẫu thuật nội soi, người bệnh có thể đến như:
+
 **_Tại Hà Nội có:_**
+
 * Bệnh viện Bạch Mai
 * Bệnh viện Việt Đức
 * Bệnh viện 108,... 
+
 _**Tại TP HCM có:**_
+
 * Bệnh viện Chợ Rẫy
 * Bệnh viện Chấn Thương Chỉnh Hình TP HCM...
 Những bệnh viện lớn này luôn đầy đủ và được cập nhật thường xuyên trang thiết bị hiện đại, kỹ thuật mới phục vụ điều trị thoát vị đĩa đệm bằng phẫu thuật, nội soi ổ khớp,....
