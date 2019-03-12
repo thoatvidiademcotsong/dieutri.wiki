@@ -2,7 +2,7 @@ Việc tìm được địa chỉ khám chữa thoát vị đĩa đệm tốt lu
 ![](http://bachmai.gov.vn/images/stories/mai_thanh/Khoa_KBTYC.jpg)
 ## Chữa thoát vị đĩa đệm ở đâu tốt?
 
-Ngày nay nhờ sự phát triển của MRI, CT, việc chẩn đoán bệnh thoát vị đĩa đệm trở nên nhanh và chính xác hơn. Điều này giúp thoát vị đĩa đệm được điều trị sớm khi chưa ở mức độ nặng.
+Ngày nay nhờ sự phát triển của MRI, CT, việc [chẩn đoán bệnh thoát vị đĩa đệm](https://github.com/thoatvidiademcotsong/dieutri/wiki/Tri%E1%BB%87u-ch%E1%BB%A9ng-c%E1%BB%A7a-b%E1%BB%87nh-tho%C3%A1t-v%E1%BB%8B-%C4%91%C4%A9a-%C4%91%E1%BB%87m-v%C3%A0-c%C3%A1ch-ch%E1%BA%A9n-%C4%91o%C3%A1n) trở nên nhanh và chính xác hơn. Điều này giúp thoát vị đĩa đệm được điều trị sớm khi chưa ở mức độ nặng.
 
 ### Điều trị bằng phương pháp bảo tồn
 
