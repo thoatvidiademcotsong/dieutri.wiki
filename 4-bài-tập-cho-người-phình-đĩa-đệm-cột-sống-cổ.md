@@ -3,6 +3,7 @@ Cột sống cổ của bạn đại diện cho bảy đốt sống nằm ngay d
 ## 4 bài tập cho phình đĩa đệm cột sống cổ
 ### Bài tập cằm
 Bài tập cằm giúp kéo dài vùng cột sống cổ trên, đó là khu vực bên dưới hộp sọ của bạn. Bắt đầu bằng cách đứng trước gương với đầu hướng về phía trước và vai bạn hơi kéo về phía sau. Hất cằm xuống một chút, cảm thấy căng nhẹ ở phía trước cổ. Đẩy cằm của bạn trở lại một chút nữa để làm căng sâu hơn. Giữ vị trí này trong hai lần đếm, sau đó thả ra để trở về vị trí bắt đầu của bạn. Lặp lại bài tập 10 lần.
+
 Tìm hiểu thêm: [Bệnh thoát vị đĩa đệm có chữa được không qua lời giải đáp của chuyên gia](https://www.24h.com.vn/tin-tuc-suc-khoe/benh-thoat-vi-dia-dem-co-chua-duoc-khong-qua-loi-giai-dap-cua-chuyen-gia-c683a1019905.html)
 ### Bài tập chuyển tiếp
 Bài tập này kéo dài các cơ xung quanh cột sống cổ và vai của bạn. Để thực hiện, đứng với vai kéo nhẹ về phía sau. Trong một chuyển động có kiểm soát, chậm, đưa cằm của bạn lên và sau đó hạ xuống về phía cổ của bạn, tạo một đường cong C với chuyển động. Thư giãn các cơ cổ khi bạn duy trì vị trí cổ của bạn. Giữ vị trí này trong 10 đến 15 giây, sau đó thả căng. Lặp lại bài tập ba đến năm lần.
@@ -10,4 +11,5 @@ Bài tập này kéo dài các cơ xung quanh cột sống cổ và vai của b�
 Một đĩa đệm cột sống cổ có thể khiến tư thế của bạn bị tổn thương do các cơ bắp căng thẳng. Tuy nhiên, duy trì tư thế thích hợp thực sự có thể giúp giảm đau và áp lực lên cột sống cổ của bạn. Để nới lỏng các cơ ở lưng trên và vai, hãy xen kẽ các ngón tay của bạn phía sau lưng với lòng bàn tay hướng vào nhau. Nâng hai tay của bạn lên và cảm thấy một sự kéo dài ở phía trước vai của bạn. Giữ vị trí này trong 10 đến 15 giây, sau đó hạ xuống để trở về vị trí bắt đầu của bạn. Lặp lại bài tập hai lần.
 ### Bóp vai
 Bài tập này là lý tưởng nếu bạn gặp phải một chỗ phình ở cột sống cổ thấp hơn. Để thực hiện, đứng hai chân rộng bằng hông. Cong cánh tay của bạn ở khuỷu tay của bạn, đưa tay lên đến xương đòn của bạn. Đầu hướng về phía trước, kéo khuỷu tay và vai ra sau, tưởng tượng xương bả vai của bạn chạm vào như bạn làm. Hít thở sâu khi bạn giữ vị trí này trong 20 giây, sau đó thả căng. Lặp lại hai đến ba lần
+
 Tham khảo thêm: [Các phương pháp điều trị cho bệnh thoát vị đĩa đệm](https://github.com/thoatvidiademcotsong/dieutri/wiki/C%C3%A1c-ph%C6%B0%C6%A1ng-ph%C3%A1p-%C4%91i%E1%BB%81u-tr%E1%BB%8B-cho-b%E1%BB%87nh-tho%C3%A1t-v%E1%BB%8B-%C4%91%C4%A9a-%C4%91%E1%BB%87m)
