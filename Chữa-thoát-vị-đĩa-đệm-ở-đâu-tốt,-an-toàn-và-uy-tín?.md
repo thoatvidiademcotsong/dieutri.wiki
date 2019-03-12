@@ -28,6 +28,7 @@ _**Tại TP HCM có:**_
 
 * Bệnh viện Chợ Rẫy
 * Bệnh viện Chấn Thương Chỉnh Hình TP HCM...
+
 Những bệnh viện lớn này luôn đầy đủ và được cập nhật thường xuyên trang thiết bị hiện đại, kỹ thuật mới phục vụ điều trị thoát vị đĩa đệm bằng phẫu thuật, nội soi ổ khớp,....
 
 Bên cạnh các hướng chữa trị nêu trên, người bệnh còn có xu hướng trị bệnh bằng YHCT bởi ưu điểm của phương pháp này là an toàn, không phải lo lắng đau đớn, tác dụng phụ.
