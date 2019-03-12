@@ -1,5 +1,5 @@
 Cột sống cổ của bạn đại diện cho bảy đốt sống nằm ngay dưới hộp sọ của bạn dẫn xuống lưng trên. Một chỗ phình ra ở vùng cột sống cổ có thể xảy ra khi vật liệu giống như gel bên trong đĩa của bạn bắt đầu thấm ra hoặc "phình ra" từ cột sống của bạn. Vật liệu này có thể gây căng thẳng lên các dây thần kinh ở cánh tay và cổ của bạn. Đau nhói, tê và yếu ở cánh tay và bàn tay của bạn có thể dẫn đến. Để giảm bớt các triệu chứng của đĩa cột sống cổ phình ra, bạn có thể thực hiện các bài tập vật lý trị liệu để giảm căng cơ và làm dịu các dây thần kinh bị kích thích.
-![](https://cdn.24h.com.vn/upload/1-2019/images/2019-01-15/Tap-dau-khoe-day-voi-10-bai-tap-thoat-vi-dia-dem-cuc-hieu-qua-nay-thoat-vi--2--1547522978-245-width660height660.jpg)
+![](http://sohanews.sohacdn.com/2018/10/11/11-15392316604801811045845.png)
 ## 4 bài tập cho phình đĩa đệm cột sống cổ
 ### Bài tập cằm
 Bài tập cằm giúp kéo dài vùng cột sống cổ trên, đó là khu vực bên dưới hộp sọ của bạn. Bắt đầu bằng cách đứng trước gương với đầu hướng về phía trước và vai bạn hơi kéo về phía sau. Hất cằm xuống một chút, cảm thấy căng nhẹ ở phía trước cổ. Đẩy cằm của bạn trở lại một chút nữa để làm căng sâu hơn. Giữ vị trí này trong hai lần đếm, sau đó thả ra để trở về vị trí bắt đầu của bạn. Lặp lại bài tập 10 lần.
